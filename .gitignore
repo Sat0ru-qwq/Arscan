@@ -1,0 +1,24 @@
+# Compiled binary
+arscan.exe
+*.exe
+
+# Claude
+.claude/
+
+# Go build cache
+*.test
+*.out
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.log
